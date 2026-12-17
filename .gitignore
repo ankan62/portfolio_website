@@ -28,3 +28,7 @@ dist
 .env
 .env.local
 .DS_Store
+vite.config.js
+package.json
+package-lock.json
+eslint.config.js
