@@ -8,7 +8,7 @@ function Projects() {
         'An AI-powered application that allows users to upload PDF documents and ask questions. Uses semantic search and Gemini to generate context-aware answers.',
       tech: ['Python', 'FAISS', 'Gemini', 'Flask', 'Streamlit'],
       icon: <FileText />,
-      github: 'https://github.com/YOUR_USERNAME/YOUR_REPO',
+      github: 'https://github.com/ankan62/pdf_summarize_rag',
       status: 'Built'
     },
     {
@@ -17,7 +17,7 @@ function Projects() {
         'A deep learning project using Convolutional Neural Networks to classify images and explore computer vision applications.',
       tech: ['Python', 'TensorFlow', 'CNN', 'Deep Learning'],
       icon: <BrainCircuit />,
-      github: 'https://github.com/YOUR_USERNAME/YOUR_REPO',
+      github: 'https://github.com/ankan62/CNN_models_s',
       status: 'Built'
     },
     {
