@@ -33,8 +33,13 @@ function Hero() {
             Explore My Work <ArrowUpRight size={18} />
           </a>
 
-          <a href="/resume.pdf" download className="btn-secondary">
-            Download CV <Download size={18} />
+          <a
+            href="/cv.pdf"
+            download="Ankan_Mondal_CV.pdf"
+            className="btn btn-primary"
+          >
+            <Download size={18} />
+            Download CV
           </a>
         </div>
 
