@@ -34,7 +34,7 @@ function Hero() {
           </a>
 
           <a
-            href="/cv.pdf"
+            href="/CV.pdf"
             download="Ankan_Mondal_CV.pdf"
             className="btn btn-primary"
           >
