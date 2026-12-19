@@ -610,3 +610,181 @@ a {
     min-height: auto;
   }
 }
+
+
+
+/* ===== UI UPGRADE ===== */
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+body {
+  background:
+    radial-gradient(ellipse at 15% 10%, #142747 0%, transparent 35%),
+    #080d18;
+}
+
+/* Sticky glass navbar */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(8, 13, 24, 0.85);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+}
+
+/* Hero glow */
+.hero {
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  width: 350px;
+  height: 350px;
+  background: #2563eb;
+  filter: blur(150px);
+  opacity: 0.13;
+  top: 10%;
+  right: 10%;
+  pointer-events: none;
+}
+
+/* Typography */
+.section-heading h2 {
+  letter-spacing: -1.5px;
+  font-weight: 800;
+}
+
+.hero h1 {
+  line-height: 1.2;
+}
+
+/* Better card effects */
+.skill-card,
+.about-card,
+.project-card,
+.visual-card {
+  transition: transform 0.3s ease,
+              border-color 0.3s ease,
+              box-shadow 0.3s ease;
+}
+
+.skill-card:hover,
+.about-card:hover,
+.project-card:hover {
+  box-shadow: 0 15px 40px rgba(37, 99, 235, 0.12);
+}
+
+/* Better buttons */
+.btn-primary,
+.btn-secondary,
+.contact-btn,
+.contact-secondary {
+  transition: all 0.25s ease;
+}
+
+.btn-primary:hover,
+.contact-btn:hover {
+  box-shadow: 0 8px 25px rgba(59, 130, 246, 0.3);
+}
+
+/* Section entrance animations */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero-content,
+.hero-visual {
+  animation: fadeUp 0.8s ease both;
+}
+
+.section-heading {
+  animation: fadeUp 0.8s ease both;
+}
+
+/* Selection color */
+::selection {
+  background: #2563eb;
+  color: white;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #080d18;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3b82f6;
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+
+.project-card {
+  position: relative;
+  overflow: hidden;
+}
+
+.project-card::before {
+  content: "";
+  position: absolute;
+  width: 120px;
+  height: 120px;
+  background: #2563eb;
+  filter: blur(90px);
+  opacity: 0;
+  top: -30px;
+  right: -20px;
+  transition: opacity 0.3s ease;
+  pointer-events: none;
+}
+
+.project-card:hover::before {
+  opacity: 0.5;
+}
+
+.project-card h3 {
+  letter-spacing: -0.5px;
+}
+
+.project-tech span {
+  transition: 0.25s ease;
+}
+
+.project-tech span:hover {
+  background: #1e3a5f;
+  color: #bfdbfe;
+}
